@@ -1,0 +1,163 @@
+[
+  {
+    "id": "box-breathing",
+    "label": "Box Breathing",
+    "description": "Breathe in for 4 counts, hold for 4, breathe out for 4, hold for 4. Repeat 3-4 times.",
+    "needIds": ["safety", "control", "rest", "clarity"],
+    "tags": ["interview-anxiety", "confidence", "structure"],
+    "durationMinutes": 2
+  },
+  {
+    "id": "5-4-3-2-1",
+    "label": "5-4-3-2-1 Grounding",
+    "description": "Notice 5 things you see, 4 you hear, 3 you can touch, 2 you smell, 1 you taste.",
+    "needIds": ["safety", "control", "clarity", "certainty"],
+    "tags": ["interview-anxiety", "confidence", "boundaries"],
+    "durationMinutes": 3
+  },
+  {
+    "id": "body-scan",
+    "label": "Quick Body Scan",
+    "description": "Close your eyes. Notice sensations from head to toe. Where do you feel tension? Breathe into it.",
+    "needIds": ["rest", "safety", "control", "clarity"],
+    "tags": ["structure", "interview-anxiety", "confidence"],
+    "durationMinutes": 5
+  },
+  {
+    "id": "name-emotion",
+    "label": "Name the Emotion",
+    "description": "Say out loud or write: 'I'm feeling [emotion] because [reason].' Naming reduces intensity.",
+    "needIds": ["clarity", "understanding", "control", "safety"],
+    "tags": ["clarity", "support", "conflict"],
+    "durationMinutes": 2
+  },
+  {
+    "id": "opposite-action",
+    "label": "Opposite Action",
+    "description": "Identify what the emotion urges you to do, then do a small opposite. Anxious? Move toward. Sad? Engage.",
+    "needIds": ["control", "progress", "growth", "competence"],
+    "tags": ["procrastination", "follow-through", "confidence"],
+    "durationMinutes": 5
+  },
+  {
+    "id": "power-pose",
+    "label": "Power Pose",
+    "description": "Stand tall, hands on hips or arms raised, for 2 minutes. Notice how your body affects your mood.",
+    "needIds": ["confidence", "control", "competence", "safety"],
+    "tags": ["interview-anxiety", "confidence", "rejection-resilience"],
+    "durationMinutes": 2
+  },
+  {
+    "id": "worry-delay",
+    "label": "Worry Delay",
+    "description": "When worry comes, write it down and set a time later to think about it. Most worries pass.",
+    "needIds": ["control", "structure", "rest", "clarity"],
+    "tags": ["interview-anxiety", "structure", "procrastination"],
+    "durationMinutes": 2
+  },
+  {
+    "id": "kind-self-talk",
+    "label": "Kind Self-Talk",
+    "description": "Notice self-criticism. Ask: What would I say to a friend? Say that to yourself instead.",
+    "needIds": ["acceptance", "safety", "understanding", "confidence"],
+    "tags": ["rejection-resilience", "confidence", "follow-through"],
+    "durationMinutes": 3
+  },
+  {
+    "id": "needs-check",
+    "label": "Needs Check-In",
+    "description": "Ask yourself: What do I need right now? Rest, connection, progress, safety? Honor one need today.",
+    "needIds": ["clarity", "understanding", "autonomy", "meaning"],
+    "tags": ["clarity", "support", "structure"],
+    "durationMinutes": 3
+  },
+  {
+    "id": "two-minute-start",
+    "label": "Two-Minute Start",
+    "description": "Commit to working on a task for just 2 minutes. Often momentum carries you forward.",
+    "needIds": ["progress", "control", "competence", "clarity"],
+    "tags": ["procrastination", "follow-through", "structure"],
+    "durationMinutes": 2
+  },
+  {
+    "id": "gratitude-3",
+    "label": "Three Good Things",
+    "description": "Name 3 good things from today, no matter how small. This shifts attention to the positive.",
+    "needIds": ["hope", "meaning", "acceptance", "connection"],
+    "tags": ["rejection-resilience", "confidence", "support"],
+    "durationMinutes": 3
+  },
+  {
+    "id": "boundary-script",
+    "label": "Boundary Script",
+    "description": "Practice: 'I need [X]. I'm not able to [Y]. Let's find another way.' Say it out loud.",
+    "needIds": ["boundaries", "respect", "autonomy", "safety"],
+    "tags": ["boundaries", "conflict", "confidence"],
+    "durationMinutes": 5
+  },
+  {
+    "id": "next-small-step",
+    "label": "Next Small Step",
+    "description": "Ask: What's the smallest next step I can take? Write it down. Do only that.",
+    "needIds": ["progress", "clarity", "competence", "control"],
+    "tags": ["procrastination", "follow-through", "structure"],
+    "durationMinutes": 2
+  },
+  {
+    "id": "permission-slip",
+    "label": "Permission Slip",
+    "description": "Write yourself permission: 'I give myself permission to [rest/say no/make mistakes].'",
+    "needIds": ["acceptance", "autonomy", "rest", "safety"],
+    "tags": ["boundaries", "support", "follow-through"],
+    "durationMinutes": 2
+  },
+  {
+    "id": "cold-water",
+    "label": "Cold Water Reset",
+    "description": "Splash cold water on your face or hold ice. This activates your dive reflex and calms you quickly.",
+    "needIds": ["safety", "control", "rest", "clarity"],
+    "tags": ["interview-anxiety", "conflict", "confidence"],
+    "durationMinutes": 1
+  },
+  {
+    "id": "values-compass",
+    "label": "Values Compass",
+    "description": "List 3 values that matter most. Ask: Does this choice move me toward or away from them?",
+    "needIds": ["meaning", "clarity", "autonomy", "growth"],
+    "tags": ["clarity", "follow-through", "confidence"],
+    "durationMinutes": 5
+  },
+  {
+    "id": "reality-check",
+    "label": "Reality Check",
+    "description": "Ask: What evidence supports my worry? What evidence contradicts it? What would I tell a friend?",
+    "needIds": ["clarity", "safety", "hope", "control"],
+    "tags": ["interview-anxiety", "rejection-resilience", "confidence"],
+    "durationMinutes": 5
+  },
+  {
+    "id": "anchor-phrase",
+    "label": "Anchor Phrase",
+    "description": "Create a short phrase that grounds you: 'I can handle this.' 'One step at a time.' Use it when stressed.",
+    "needIds": ["safety", "confidence", "control", "hope"],
+    "tags": ["interview-anxiety", "confidence", "rejection-resilience"],
+    "durationMinutes": 2
+  },
+  {
+    "id": "shake-it-off",
+    "label": "Shake It Off",
+    "description": "Stand and shake your hands, arms, legs for 30 seconds. Animals do this to release stress.",
+    "needIds": ["rest", "control", "safety", "clarity"],
+    "tags": ["interview-anxiety", "structure", "conflict"],
+    "durationMinutes": 1
+  },
+  {
+    "id": "future-self",
+    "label": "Future Self Check",
+    "description": "Ask: What will future me thank present me for? Let that guide your next action.",
+    "needIds": ["meaning", "progress", "growth", "hope"],
+    "tags": ["follow-through", "procrastination", "clarity"],
+    "durationMinutes": 3
+  }
+]
+

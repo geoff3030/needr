@@ -1,0 +1,143 @@
+[
+  {
+    "id": "safety",
+    "label": "Safety",
+    "description": "Feeling secure and protected from harm",
+    "category": "Security",
+    "tags": ["interview-anxiety", "rejection-resilience", "boundaries"]
+  },
+  {
+    "id": "certainty",
+    "label": "Certainty",
+    "description": "Knowing what to expect and feeling stable",
+    "category": "Security",
+    "tags": ["structure", "clarity", "interview-anxiety"]
+  },
+  {
+    "id": "control",
+    "label": "Control",
+    "description": "Having influence over your situation and choices",
+    "category": "Autonomy",
+    "tags": ["autonomy", "boundaries", "confidence"]
+  },
+  {
+    "id": "autonomy",
+    "label": "Autonomy",
+    "description": "Freedom to make your own decisions",
+    "category": "Autonomy",
+    "tags": ["boundaries", "confidence", "follow-through"]
+  },
+  {
+    "id": "respect",
+    "label": "Respect",
+    "description": "Being valued and treated with dignity",
+    "category": "Connection",
+    "tags": ["conflict", "boundaries", "confidence"]
+  },
+  {
+    "id": "boundaries",
+    "label": "Boundaries",
+    "description": "Having clear limits that are honored",
+    "category": "Autonomy",
+    "tags": ["conflict", "boundaries", "support"]
+  },
+  {
+    "id": "connection",
+    "label": "Connection",
+    "description": "Feeling close and linked to others",
+    "category": "Connection",
+    "tags": ["support", "belonging", "rejection-resilience"]
+  },
+  {
+    "id": "belonging",
+    "label": "Belonging",
+    "description": "Feeling accepted as part of a group",
+    "category": "Connection",
+    "tags": ["support", "community", "rejection-resilience"]
+  },
+  {
+    "id": "understanding",
+    "label": "Understanding",
+    "description": "Being seen and comprehended by others",
+    "category": "Connection",
+    "tags": ["support", "clarity", "conflict"]
+  },
+  {
+    "id": "support",
+    "label": "Support",
+    "description": "Having help available when needed",
+    "category": "Connection",
+    "tags": ["support", "structure", "follow-through"]
+  },
+  {
+    "id": "competence",
+    "label": "Competence",
+    "description": "Feeling capable and effective",
+    "category": "Growth",
+    "tags": ["confidence", "interview-anxiety", "procrastination"]
+  },
+  {
+    "id": "confidence",
+    "label": "Confidence",
+    "description": "Trusting in your own abilities",
+    "category": "Growth",
+    "tags": ["confidence", "interview-anxiety", "rejection-resilience"]
+  },
+  {
+    "id": "growth",
+    "label": "Growth",
+    "description": "Developing and improving over time",
+    "category": "Growth",
+    "tags": ["progress", "follow-through", "clarity"]
+  },
+  {
+    "id": "progress",
+    "label": "Progress",
+    "description": "Moving forward toward your goals",
+    "category": "Growth",
+    "tags": ["procrastination", "follow-through", "structure"]
+  },
+  {
+    "id": "clarity",
+    "label": "Clarity",
+    "description": "Having clear understanding and direction",
+    "category": "Meaning",
+    "tags": ["clarity", "structure", "procrastination"]
+  },
+  {
+    "id": "meaning",
+    "label": "Meaning",
+    "description": "Feeling that life has purpose and significance",
+    "category": "Meaning",
+    "tags": ["clarity", "purpose", "follow-through"]
+  },
+  {
+    "id": "rest",
+    "label": "Rest",
+    "description": "Having time to recover and recharge",
+    "category": "Wellbeing",
+    "tags": ["structure", "boundaries", "support"]
+  },
+  {
+    "id": "structure",
+    "label": "Structure",
+    "description": "Having organization and predictable routines",
+    "category": "Security",
+    "tags": ["structure", "follow-through", "procrastination"]
+  },
+  {
+    "id": "hope",
+    "label": "Hope",
+    "description": "Believing positive change is possible",
+    "category": "Meaning",
+    "tags": ["rejection-resilience", "confidence", "progress"]
+  },
+  {
+    "id": "acceptance",
+    "label": "Acceptance",
+    "description": "Being received without judgment",
+    "category": "Connection",
+    "tags": ["rejection-resilience", "support", "belonging"]
+  }
+]
+

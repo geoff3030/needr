@@ -1,0 +1,243 @@
+[
+  {
+    "id": "avoid-situation",
+    "label": "Avoiding the situation",
+    "type": "shortTerm",
+    "description": "Staying away from challenging situations to reduce immediate discomfort",
+    "needIds": ["safety", "control", "certainty"],
+    "commonContexts": ["interview-anxiety", "conflict", "rejection-resilience"]
+  },
+  {
+    "id": "procrastinate",
+    "label": "Putting things off",
+    "type": "shortTerm",
+    "description": "Delaying tasks to avoid immediate stress or discomfort",
+    "needIds": ["rest", "safety", "control"],
+    "commonContexts": ["procrastination", "follow-through", "interview-anxiety"]
+  },
+  {
+    "id": "overthink",
+    "label": "Over-analyzing everything",
+    "type": "shortTerm",
+    "description": "Repeatedly thinking through scenarios without taking action",
+    "needIds": ["certainty", "control", "safety", "clarity"],
+    "commonContexts": ["interview-anxiety", "procrastination", "clarity"]
+  },
+  {
+    "id": "people-please",
+    "label": "Saying yes to avoid conflict",
+    "type": "shortTerm",
+    "description": "Agreeing with others to maintain peace, even at personal cost",
+    "needIds": ["connection", "acceptance", "safety", "belonging"],
+    "commonContexts": ["boundaries", "conflict", "support"]
+  },
+  {
+    "id": "isolate",
+    "label": "Withdrawing from others",
+    "type": "shortTerm",
+    "description": "Pulling away from social contact when feeling overwhelmed",
+    "needIds": ["rest", "safety", "control"],
+    "commonContexts": ["rejection-resilience", "support", "belonging"]
+  },
+  {
+    "id": "distract",
+    "label": "Distracting with screens or media",
+    "type": "shortTerm",
+    "description": "Using entertainment to avoid uncomfortable feelings",
+    "needIds": ["rest", "control", "safety"],
+    "commonContexts": ["procrastination", "structure", "follow-through"]
+  },
+  {
+    "id": "self-criticism",
+    "label": "Being hard on yourself",
+    "type": "shortTerm",
+    "description": "Criticizing yourself harshly as a way to try to improve",
+    "needIds": ["competence", "progress", "growth"],
+    "commonContexts": ["confidence", "rejection-resilience", "interview-anxiety"]
+  },
+  {
+    "id": "compare",
+    "label": "Comparing yourself to others",
+    "type": "shortTerm",
+    "description": "Measuring your worth against others' achievements",
+    "needIds": ["confidence", "belonging", "competence"],
+    "commonContexts": ["confidence", "rejection-resilience", "progress"]
+  },
+  {
+    "id": "rush",
+    "label": "Rushing to get it done",
+    "type": "shortTerm",
+    "description": "Hurrying through tasks without care to relieve pressure",
+    "needIds": ["progress", "control", "rest"],
+    "commonContexts": ["follow-through", "procrastination", "structure"]
+  },
+  {
+    "id": "overcommit",
+    "label": "Taking on too much",
+    "type": "shortTerm",
+    "description": "Saying yes to more than you can handle",
+    "needIds": ["connection", "acceptance", "competence", "belonging"],
+    "commonContexts": ["boundaries", "support", "structure"]
+  },
+  {
+    "id": "suppress",
+    "label": "Pushing feelings down",
+    "type": "shortTerm",
+    "description": "Ignoring or suppressing emotions to get through the day",
+    "needIds": ["safety", "control", "rest"],
+    "commonContexts": ["conflict", "support", "boundaries"]
+  },
+  {
+    "id": "blame-others",
+    "label": "Blaming external factors",
+    "type": "shortTerm",
+    "description": "Attributing problems to others or circumstances",
+    "needIds": ["safety", "control", "respect"],
+    "commonContexts": ["conflict", "boundaries", "rejection-resilience"]
+  },
+  {
+    "id": "perfectionism",
+    "label": "Waiting until it's perfect",
+    "type": "shortTerm",
+    "description": "Delaying action until conditions seem ideal",
+    "needIds": ["certainty", "competence", "safety", "control"],
+    "commonContexts": ["procrastination", "follow-through", "interview-anxiety"]
+  },
+  {
+    "id": "seek-reassurance",
+    "label": "Constantly seeking reassurance",
+    "type": "shortTerm",
+    "description": "Repeatedly asking others for validation",
+    "needIds": ["certainty", "acceptance", "safety", "connection"],
+    "commonContexts": ["confidence", "support", "interview-anxiety"]
+  },
+  {
+    "id": "catastrophize",
+    "label": "Imagining worst-case scenarios",
+    "type": "shortTerm",
+    "description": "Focusing on the worst possible outcomes",
+    "needIds": ["safety", "certainty", "control"],
+    "commonContexts": ["interview-anxiety", "rejection-resilience", "confidence"]
+  },
+  {
+    "id": "grounding",
+    "label": "Practicing grounding techniques",
+    "type": "longTerm",
+    "description": "Using sensory awareness to feel present and calm",
+    "needIds": ["safety", "control", "clarity", "rest"],
+    "commonContexts": ["interview-anxiety", "confidence", "structure"]
+  },
+  {
+    "id": "mindful-pause",
+    "label": "Taking a mindful pause",
+    "type": "longTerm",
+    "description": "Stopping to breathe and notice before reacting",
+    "needIds": ["clarity", "control", "rest", "safety"],
+    "commonContexts": ["conflict", "boundaries", "interview-anxiety"]
+  },
+  {
+    "id": "boundary-setting",
+    "label": "Setting clear boundaries",
+    "type": "longTerm",
+    "description": "Communicating your limits respectfully and firmly",
+    "needIds": ["boundaries", "respect", "autonomy", "safety"],
+    "commonContexts": ["conflict", "boundaries", "support"]
+  },
+  {
+    "id": "reach-out",
+    "label": "Reaching out for support",
+    "type": "longTerm",
+    "description": "Asking someone you trust for help or connection",
+    "needIds": ["connection", "support", "belonging", "understanding"],
+    "commonContexts": ["support", "rejection-resilience", "belonging"]
+  },
+  {
+    "id": "self-compassion",
+    "label": "Practicing self-compassion",
+    "type": "longTerm",
+    "description": "Treating yourself with the kindness you'd offer a friend",
+    "needIds": ["acceptance", "safety", "understanding", "rest"],
+    "commonContexts": ["rejection-resilience", "confidence", "follow-through"]
+  },
+  {
+    "id": "small-steps",
+    "label": "Breaking tasks into small steps",
+    "type": "longTerm",
+    "description": "Dividing overwhelming tasks into manageable pieces",
+    "needIds": ["progress", "competence", "clarity", "control"],
+    "commonContexts": ["procrastination", "follow-through", "structure"]
+  },
+  {
+    "id": "values-check",
+    "label": "Reconnecting with your values",
+    "type": "longTerm",
+    "description": "Reflecting on what matters most to guide decisions",
+    "needIds": ["meaning", "clarity", "autonomy", "growth"],
+    "commonContexts": ["clarity", "follow-through", "confidence"]
+  },
+  {
+    "id": "scheduled-worry",
+    "label": "Scheduling worry time",
+    "type": "longTerm",
+    "description": "Setting aside specific time to address concerns",
+    "needIds": ["control", "structure", "rest", "clarity"],
+    "commonContexts": ["interview-anxiety", "structure", "procrastination"]
+  },
+  {
+    "id": "prepare-practice",
+    "label": "Preparing and practicing",
+    "type": "longTerm",
+    "description": "Building confidence through rehearsal and readiness",
+    "needIds": ["competence", "confidence", "certainty", "control"],
+    "commonContexts": ["interview-anxiety", "confidence", "follow-through"]
+  },
+  {
+    "id": "reframe",
+    "label": "Reframing the situation",
+    "type": "longTerm",
+    "description": "Looking at challenges from a different perspective",
+    "needIds": ["clarity", "hope", "control", "growth"],
+    "commonContexts": ["rejection-resilience", "confidence", "interview-anxiety"]
+  },
+  {
+    "id": "body-movement",
+    "label": "Moving your body",
+    "type": "longTerm",
+    "description": "Using physical activity to process emotions",
+    "needIds": ["rest", "control", "clarity", "progress"],
+    "commonContexts": ["structure", "procrastination", "interview-anxiety"]
+  },
+  {
+    "id": "journaling",
+    "label": "Writing down your thoughts",
+    "type": "longTerm",
+    "description": "Processing emotions through written reflection",
+    "needIds": ["clarity", "understanding", "control", "meaning"],
+    "commonContexts": ["clarity", "rejection-resilience", "follow-through"]
+  },
+  {
+    "id": "time-blocking",
+    "label": "Using time blocks",
+    "type": "longTerm",
+    "description": "Scheduling focused work periods with breaks",
+    "needIds": ["structure", "progress", "control", "rest"],
+    "commonContexts": ["procrastination", "follow-through", "structure"]
+  },
+  {
+    "id": "celebrate-wins",
+    "label": "Celebrating small wins",
+    "type": "longTerm",
+    "description": "Acknowledging progress and accomplishments",
+    "needIds": ["progress", "competence", "confidence", "hope"],
+    "commonContexts": ["confidence", "follow-through", "rejection-resilience"]
+  },
+  {
+    "id": "assertive-communication",
+    "label": "Communicating assertively",
+    "type": "longTerm",
+    "description": "Expressing needs clearly while respecting others",
+    "needIds": ["respect", "boundaries", "autonomy", "understanding"],
+    "commonContexts": ["conflict", "boundaries", "confidence"]
+  }
+]
+

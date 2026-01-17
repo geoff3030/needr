@@ -1,0 +1,163 @@
+[
+  {
+    "id": "morning-intention",
+    "label": "Morning Intention",
+    "description": "Each morning, set one intention for the day. Write it somewhere visible.",
+    "needIds": ["clarity", "meaning", "progress", "control"],
+    "tags": ["structure", "follow-through", "clarity"],
+    "frequency": "daily"
+  },
+  {
+    "id": "evening-reflection",
+    "label": "Evening Reflection",
+    "description": "Before bed, note one thing that went well and one thing to try differently tomorrow.",
+    "needIds": ["growth", "clarity", "progress", "meaning"],
+    "tags": ["follow-through", "structure", "confidence"],
+    "frequency": "daily"
+  },
+  {
+    "id": "daily-movement",
+    "label": "Daily Movement",
+    "description": "Move your body for at least 10 minutes each day. Walk, stretch, dance—whatever feels good.",
+    "needIds": ["rest", "control", "progress", "safety"],
+    "tags": ["structure", "confidence", "follow-through"],
+    "frequency": "daily"
+  },
+  {
+    "id": "hydration-check",
+    "label": "Hydration Check",
+    "description": "Drink a glass of water first thing in the morning and before each meal.",
+    "needIds": ["rest", "control", "structure", "safety"],
+    "tags": ["structure", "follow-through", "support"],
+    "frequency": "daily"
+  },
+  {
+    "id": "weekly-review",
+    "label": "Weekly Review",
+    "description": "Once a week, review your wins, challenges, and set 1-3 priorities for next week.",
+    "needIds": ["clarity", "progress", "control", "meaning"],
+    "tags": ["structure", "follow-through", "clarity"],
+    "frequency": "weekly"
+  },
+  {
+    "id": "connection-reach-out",
+    "label": "Connection Reach-Out",
+    "description": "Reach out to one person each week just to check in or share something positive.",
+    "needIds": ["connection", "belonging", "support", "acceptance"],
+    "tags": ["support", "rejection-resilience", "belonging"],
+    "frequency": "weekly"
+  },
+  {
+    "id": "digital-sunset",
+    "label": "Digital Sunset",
+    "description": "Put screens away 30 minutes before bed. Read, stretch, or simply rest.",
+    "needIds": ["rest", "structure", "control", "safety"],
+    "tags": ["structure", "boundaries", "support"],
+    "frequency": "daily"
+  },
+  {
+    "id": "single-tasking",
+    "label": "Single-Tasking Practice",
+    "description": "Choose one task and focus only on it until done or for a set time. Close other tabs.",
+    "needIds": ["progress", "clarity", "competence", "control"],
+    "tags": ["procrastination", "follow-through", "structure"],
+    "frequency": "daily"
+  },
+  {
+    "id": "pause-before-yes",
+    "label": "Pause Before Yes",
+    "description": "When asked to commit, say 'Let me check and get back to you.' Give yourself time to decide.",
+    "needIds": ["boundaries", "autonomy", "control", "rest"],
+    "tags": ["boundaries", "conflict", "support"],
+    "frequency": "as-needed"
+  },
+  {
+    "id": "morning-quiet",
+    "label": "Morning Quiet Time",
+    "description": "Spend 5 minutes in silence before starting your day. No phone, no tasks.",
+    "needIds": ["rest", "clarity", "safety", "control"],
+    "tags": ["structure", "interview-anxiety", "confidence"],
+    "frequency": "daily"
+  },
+  {
+    "id": "progress-not-perfect",
+    "label": "Progress Not Perfect",
+    "description": "At end of day, ask: Did I make progress? Not 'Was it perfect?' Celebrate any forward movement.",
+    "needIds": ["progress", "acceptance", "hope", "competence"],
+    "tags": ["follow-through", "procrastination", "confidence"],
+    "frequency": "daily"
+  },
+  {
+    "id": "nature-time",
+    "label": "Time in Nature",
+    "description": "Spend at least 15 minutes outside each day. Even a short walk counts.",
+    "needIds": ["rest", "clarity", "connection", "safety"],
+    "tags": ["structure", "support", "confidence"],
+    "frequency": "daily"
+  },
+  {
+    "id": "prepare-tomorrow",
+    "label": "Prepare Tomorrow Tonight",
+    "description": "Before bed, lay out clothes, pack bag, or write tomorrow's top 3 priorities.",
+    "needIds": ["structure", "control", "certainty", "progress"],
+    "tags": ["structure", "follow-through", "interview-anxiety"],
+    "frequency": "daily"
+  },
+  {
+    "id": "gratitude-practice",
+    "label": "Gratitude Practice",
+    "description": "Each day, write or say 3 things you're grateful for. Be specific.",
+    "needIds": ["hope", "meaning", "connection", "acceptance"],
+    "tags": ["rejection-resilience", "confidence", "support"],
+    "frequency": "daily"
+  },
+  {
+    "id": "skill-building",
+    "label": "Weekly Skill Building",
+    "description": "Dedicate 30 minutes each week to learning something that supports your goals.",
+    "needIds": ["growth", "competence", "progress", "meaning"],
+    "tags": ["follow-through", "confidence", "interview-anxiety"],
+    "frequency": "weekly"
+  },
+  {
+    "id": "rest-day",
+    "label": "Intentional Rest Day",
+    "description": "Schedule one day or half-day each week for rest. Protect it from obligations.",
+    "needIds": ["rest", "boundaries", "autonomy", "safety"],
+    "tags": ["boundaries", "structure", "support"],
+    "frequency": "weekly"
+  },
+  {
+    "id": "worry-journal",
+    "label": "Worry Journal",
+    "description": "Write worries in a journal. Review weekly—notice how many resolved themselves.",
+    "needIds": ["control", "clarity", "safety", "hope"],
+    "tags": ["interview-anxiety", "structure", "rejection-resilience"],
+    "frequency": "as-needed"
+  },
+  {
+    "id": "accountability-check",
+    "label": "Accountability Check-In",
+    "description": "Share a goal with someone and check in weekly on progress. Support goes both ways.",
+    "needIds": ["support", "progress", "connection", "competence"],
+    "tags": ["follow-through", "support", "confidence"],
+    "frequency": "weekly"
+  },
+  {
+    "id": "celebrate-weekly",
+    "label": "Weekly Celebration",
+    "description": "Each week, acknowledge one thing you're proud of—no matter how small.",
+    "needIds": ["confidence", "progress", "acceptance", "hope"],
+    "tags": ["confidence", "follow-through", "rejection-resilience"],
+    "frequency": "weekly"
+  },
+  {
+    "id": "values-alignment",
+    "label": "Values Alignment Check",
+    "description": "Monthly, ask: Am I living in line with my values? Adjust one thing if not.",
+    "needIds": ["meaning", "autonomy", "clarity", "growth"],
+    "tags": ["clarity", "follow-through", "confidence"],
+    "frequency": "monthly"
+  }
+]
+

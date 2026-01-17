@@ -1,0 +1,115 @@
+[
+  {
+    "id": "anxious",
+    "label": "Anxious",
+    "colorZone": "red",
+    "description": "Feeling worried or uneasy about what might happen",
+    "linkedNeedIds": ["safety", "certainty", "support", "control", "clarity"]
+  },
+  {
+    "id": "angry",
+    "label": "Angry",
+    "colorZone": "red",
+    "description": "Feeling strong displeasure or hostility",
+    "linkedNeedIds": ["respect", "boundaries", "fairness", "autonomy", "understanding"]
+  },
+  {
+    "id": "frustrated",
+    "label": "Frustrated",
+    "colorZone": "red",
+    "description": "Feeling upset because of inability to change or achieve something",
+    "linkedNeedIds": ["progress", "competence", "clarity", "support", "autonomy"]
+  },
+  {
+    "id": "overwhelmed",
+    "label": "Overwhelmed",
+    "colorZone": "red",
+    "description": "Feeling buried by too many demands or emotions",
+    "linkedNeedIds": ["rest", "support", "structure", "clarity", "boundaries"]
+  },
+  {
+    "id": "sad",
+    "label": "Sad",
+    "colorZone": "blue",
+    "description": "Feeling unhappy or sorrowful",
+    "linkedNeedIds": ["connection", "comfort", "understanding", "acceptance", "support"]
+  },
+  {
+    "id": "lonely",
+    "label": "Lonely",
+    "colorZone": "blue",
+    "description": "Feeling isolated or without companionship",
+    "linkedNeedIds": ["connection", "belonging", "acceptance", "intimacy", "community"]
+  },
+  {
+    "id": "hopeless",
+    "label": "Hopeless",
+    "colorZone": "blue",
+    "description": "Feeling like things won't get better",
+    "linkedNeedIds": ["hope", "meaning", "support", "progress", "possibility"]
+  },
+  {
+    "id": "disappointed",
+    "label": "Disappointed",
+    "colorZone": "blue",
+    "description": "Feeling let down when expectations aren't met",
+    "linkedNeedIds": ["trust", "reliability", "understanding", "acceptance", "clarity"]
+  },
+  {
+    "id": "excited",
+    "label": "Excited",
+    "colorZone": "yellow",
+    "description": "Feeling eager and enthusiastic anticipation",
+    "linkedNeedIds": ["stimulation", "growth", "expression", "adventure", "connection"]
+  },
+  {
+    "id": "nervous",
+    "label": "Nervous",
+    "colorZone": "yellow",
+    "description": "Feeling worried about an upcoming event",
+    "linkedNeedIds": ["confidence", "preparation", "support", "competence", "safety"]
+  },
+  {
+    "id": "restless",
+    "label": "Restless",
+    "colorZone": "yellow",
+    "description": "Feeling unable to rest or relax",
+    "linkedNeedIds": ["movement", "stimulation", "purpose", "clarity", "expression"]
+  },
+  {
+    "id": "impatient",
+    "label": "Impatient",
+    "colorZone": "yellow",
+    "description": "Feeling eager for change or action",
+    "linkedNeedIds": ["progress", "efficiency", "control", "stimulation", "autonomy"]
+  },
+  {
+    "id": "calm",
+    "label": "Calm",
+    "colorZone": "green",
+    "description": "Feeling peaceful and at ease",
+    "linkedNeedIds": ["peace", "safety", "rest", "balance", "acceptance"]
+  },
+  {
+    "id": "confident",
+    "label": "Confident",
+    "colorZone": "green",
+    "description": "Feeling self-assured and capable",
+    "linkedNeedIds": ["confidence", "competence", "autonomy", "respect", "growth"]
+  },
+  {
+    "id": "grateful",
+    "label": "Grateful",
+    "colorZone": "green",
+    "description": "Feeling thankful and appreciative",
+    "linkedNeedIds": ["appreciation", "connection", "meaning", "abundance", "belonging"]
+  },
+  {
+    "id": "hopeful",
+    "label": "Hopeful",
+    "colorZone": "green",
+    "description": "Feeling optimistic about the future",
+    "linkedNeedIds": ["hope", "possibility", "growth", "trust", "meaning"]
+  }
+]
+
